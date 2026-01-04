@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emolive</title>
+</head>
+
+<body>
+  <div id="app">
+    <header>
+      <h1>Emolive</h1>
+    </header>
+
+    <div class="container">
+      <div class="video-card">
+        <div class="video-container">
+          <video id="webcam" autoplay playsinline></video>
+          <canvas id="canvas"></canvas>
+        </div>
+        <div class="face-indicator" id="face-indicator">
+          <span class="indicator-dot"></span>
+          <span class="indicator-text">No Face Detected</span>
+        </div>
+      </div>
+
+      <div class="emotion-card">
+        <div class="emoji-display" id="emoji-display">😐</div>
+        <div class="emotion-label" id="emotion-label">Neutral</div>
+        <div class="confidence" id="confidence">Confidence: --</div>
+      </div>
+    </div>
+
+    <div class="status" id="status">Initializing...</div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
