@@ -1,7 +1,3 @@
-/**
- * Emotion detection utilities using MediaPipe Face Landmarker blendshapes
- */
-
 const EMOTION_MAPPING = {
   happy: '😄',
   sad: '😢',

@@ -1,40 +1,37 @@
-# Emotion Detection AI
+# Emolive
 
-A simple, lightweight emotion detection application that uses your webcam to detect faces and classify emotions into 7 categories: Angry, Disgust, Fear, Happy, Sad, Surprise, and Neutral.
+**Emolive** is a real-time emotion detection web application that runs entirely in your browser using **AI**.
 
-## Features
-- **Real-time Detection**: Uses OpenCV for fast face detection.
-- **Lightweight**: Runs on CPU with a small TFLite model.
-- **Privacy Focused**: All processing happens locally on your device.
+## 🚀 Features
+- **Real-time Emotions**: Detects 7 emotions (Happy, Sad, Angry, Surprise, Fear, Disgust, Neutral) instantly.
+- **Privacy First**: All processing is done locally in your browser using **MediaPipe**. No video is sent to any server.
+- **High Performance**: Powered by WebAssembly and GPU acceleration.
+- **Modern UI**: Built with Vite and Glassmorphism design.
 
-## Setup
+## 🛠️ Tech Stack
+- **Framework**: [Vite](https://vitejs.dev/)
+- **AI Engine**: [Google MediaPipe Face Landmarker](https://developers.google.com/mediapipe/solutions/vision/face_landmarker)
+- **Language**: JavaScript (ES Modules)
+
+## 📦 Installation
 
 1.  **Install Dependencies**:
     ```bash
-    pip install -r requirements.txt
+    npm install
     ```
 
-2.  **Download Models**:
-    Run the helper script to download the required TFLite model and Haar cascade file.
+2.  **Start the Development Server**:
     ```bash
-    python download_model.py
+    npm run dev
     ```
-    
-    > [!NOTE]
-    > If the automatic download fails, you can manually download a FER-2013 TFLite model (e.g., from [GitHub](https://github.com/shubham0204/Face-Emotion-Recognition-TFLite/raw/master/app/src/main/assets/model.tflite) or [Kaggle](https://www.kaggle.com/)) and save it as `models/model.tflite`.
-    > The application will still run without the model, but it will only detect faces, not emotions.
 
-## Usage
+## 🎮 Usage
+1. Open the local link (usually `http://localhost:5173`).
+2. Allow camera access when prompted.
+3. Make faces at the camera to see the AI detect your emotions!
 
-Run the main application:
-```bash
-python main.py
-```
+## 📸 How it Works
+The application tracks **52 facial blendshapes** (muscle movements) to calculate the probability of each emotion.
 
-- A window will open showing your webcam feed.
-- The AI will draw a box around detected faces and display the predicted emotion.
-- Press **'q'** to quit the application.
-
-## Troubleshooting
-- **Webcam not opening?** Ensure no other app is using the camera.
-- **Slow performance?** This app is optimized for CPU, but very old hardware might still struggle. Ensure you have good lighting for better face detection.
+---
+Built with ❤️ using MediaPipe and Vite.
